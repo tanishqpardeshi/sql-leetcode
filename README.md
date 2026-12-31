@@ -23,4 +23,12 @@ this is done to connect leetcode progress to github
 | [1907-count-salary-categories](https://github.com/tanishqpardeshi/sql-leetcode/tree/master/1907-count-salary-categories) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/tanishqpardeshi/sql-leetcode/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/tanishqpardeshi/sql-leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/tanishqpardeshi/sql-leetcode/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/tanishqpardeshi/sql-leetcode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
